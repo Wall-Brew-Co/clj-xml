@@ -90,7 +90,7 @@ jobs:
       # https://github.com/nnichols/clojure-lint-action
       - name: Lint Clojure
         id: clj-kondo
-        uses: nnichols/clojure-lint-action@0cf2245e83a1b3c74ebe487ef18d96a483fc5f36 # v11
+        uses: nnichols/clojure-lint-action@ea97cebc9ec665428fcc043ef8a280aed0ff8f72 # v11
         with:
           github_token: ${{ secrets.WALL_BREW_BOT_PAT }}
           reporter: github-pr-review
